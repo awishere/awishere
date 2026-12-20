@@ -1,1 +1,25 @@
-<p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&height=185&color=0:12001f,50:5b21b6,100:c084fc&text=Anas&fontColor=ffffff&fontSize=58&fontAlignY=38&desc=software%20engineer%20%7C%20Flutter%20%7C%20backend%20%7C%20AI%20workflows&descSize=16&descAlignY=58&animation=fadeIn" alt="Anas" /> </p> <p align="center"> <img src="https://img.shields.io/badge/Flutter-9333ea?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" /> <img src="https://img.shields.io/badge/Backend-4c1d95?style=flat-square" alt="Backend" /> <img src="https://img.shields.io/badge/Integrations-5b21b6?style=flat-square" alt="Integrations" /> <img src="https://img.shields.io/badge/Deployments-6d28d9?style=flat-square" alt="Deployments" /> <img src="https://img.shields.io/badge/AWS-1b102d?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS" /> <img src="https://img.shields.io/badge/Azure-2b124c?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure" /> <img src="https://img.shields.io/badge/AI%20Workflows-a855f7?style=flat-square" alt="AI Workflows" /> </p> <br /> <h2>About</h2> <p> Software engineer with experience across Flutter, backend development, deployments, integrations, cloud work, and AI workflows. </p> <p> I like building practical software: apps that feel clean, APIs that hold together, deployments that are documented, and AI features that are useful without pretending to be magic. </p> <p align="center"> <img src="https://skillicons.dev/icons?i=flutter,dart,python,fastapi,postgres,docker,aws,azure,nodejs,ts,git,githubactions" alt="Flutter, Dart, Python, FastAPI, PostgreSQL, Docker, AWS, Azure, Node.js, TypeScript, Git, GitHub Actions" /> </p> <h2>Work</h2> <ul> <li>Flutter and mobile app development</li> <li>Backend APIs, admin tools, and database-backed systems</li> <li>Deployments, debugging, AWS/Azure setup, and production cleanup</li> <li>Integrations with third-party APIs, auth flows, sync jobs, and webhooks</li> <li>AI workflows with retrieval, drafts, review loops, privacy, and sources</li> </ul> <h2>Selected Case Studies</h2> <ul> <li><a href="https://github.com/awishere/opstrace-case-study">OpsTrace</a> - local-first deployment workspace with guarded execution, verification, and audit reports</li> <li><a href="https://github.com/awishere/supportlens-ai-case-study">SupportLens AI</a> - support inbox copilot with retrieval, citations, OAuth, redaction, and human review</li> <li><a href="https://github.com/awishere/invoiceiq-case-study">InvoiceIQ</a> - invoice extraction and review MVP with search, analytics, and CSV export</li> <li><a href="https://github.com/awishere/codebase-investigator-case-study">Codebase Investigator</a> - AI codebase analysis with hybrid retrieval, citations, and trust checks</li> </ul> <h2>Contact</h2> <p> <a href="https://www.linkedin.com/in/anas-naveed"> <img src="https://img.shields.io/badge/LinkedIn-anas--naveed-5b21b6?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /> </a> <a href="mailto:anaswaheed1799@gmail.com"> <img src="https://img.shields.io/badge/Email-anaswaheed1799%40gmail.com-7e22ce?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /> </a> </p>
+# Anas Naveed
+
+Senior full-stack engineer based in Karachi, Pakistan.
+
+I build production software across backend APIs, Flutter applications, integrations and practical AI workflows. My work spans implementation, architecture, deployment and ongoing production support.
+
+[Portfolio](https://anasnaveed.com) · [LinkedIn](https://www.linkedin.com/in/anas-naveed/) · [Email](mailto:anaswaheed1799@gmail.com)
+
+## Selected work
+
+| Project | Focus | Links |
+| :--- | :--- | :--- |
+| Codebase Investigator | Repository analysis, hybrid retrieval and source citations | [Source](https://github.com/awishere/codebase-investigator) · [Case study](https://anasnaveed.com/case-studies/codebase-investigator) |
+| OpsTrace | Deployment planning, guarded execution and audit reports | [Case study](https://anasnaveed.com/case-studies/opstrace) · [Homebrew](https://github.com/awishere/homebrew-opstrace) |
+| SupportLens AI | Support inbox workflow, retrieval, redaction and human review | [Case study](https://anasnaveed.com/case-studies/supportlens-ai) |
+| InvoiceIQ | Invoice extraction, correction, search and export | [Source](https://github.com/awishere/invoiceiq) · [Case study](https://anasnaveed.com/case-studies/invoiceiq) |
+
+Additional mobile and product case studies are available on my [portfolio](https://anasnaveed.com/#work).
+
+## Engineering focus
+
+**Backend** — Python, FastAPI, NestJS, PostgreSQL, Redis  
+**Mobile** — Flutter, Dart, BLoC, native integrations  
+**Delivery** — Docker, AWS, CI/CD, API integrations  
+**AI workflows** — Retrieval, source citations, extraction and human review
